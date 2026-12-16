@@ -102,3 +102,9 @@ We thank the contributors of these projects for sharing their code and ideas.
 - [MONAI](https://github.com/Project-MONAI/MONAI)
 - [mHC-lite](https://github.com/FFTYYY/mhc-lite)
 - [surface-distance](https://github.com/google-deepmind/surface-distance)
+
+## License
+
+Flumina is licensed under the [Apache License 2.0](LICENSE).
+
+Third-party components retain their respective licenses and copyright notices.
