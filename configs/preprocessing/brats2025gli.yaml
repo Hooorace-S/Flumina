@@ -1,0 +1,19 @@
+dataset: BraTS-2025-GLI
+project_root: ../..
+raw_root: raw/BraTS-2025-GLI
+output_root: data/BraTS-2025-GLI
+split_root: splits/BraTS-2025-GLI
+workers: 1
+sources:
+  postoperative_additional_training: training_data_additional
+  postoperative_training: training_data1_v2
+  postoperative_validation: validation_data
+  preoperative_training: BraTS2025-GLI-PRE-Challenge-TrainingData
+  preoperative_validation: BraTS2025-GLI-PRE-Challenge-ValidationData
+processing:
+  minimum_size: 128
+storage:
+  blosc2_version: 4.1.2
+  clevel: 8
+  chunk_spatial: 64
+  block_spatial: 16

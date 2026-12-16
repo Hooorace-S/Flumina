@@ -1,0 +1,10 @@
+dataset: KiTS-2023
+project_root: ../..
+raw_root: raw/KiTS-2023
+output_root: data/KiTS-2023
+split_root: splits/KiTS-2023
+reference_manifest: splits/KiTS-2023/reference.json
+image_pattern: imagesTr/{case_id}_0000.nii.gz
+label_pattern: labelsTr/{case_id}.nii.gz
+verify_reference: true
+case_paths: {}

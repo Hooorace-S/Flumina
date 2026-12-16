@@ -1,0 +1,3 @@
+[flake8]
+max-line-length = 128
+extend-exclude = .work,.cache,.pytest-tmp,.pytest_cache,.ruff_cache,__pycache__,data,raw,runs,results

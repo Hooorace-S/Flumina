@@ -1,0 +1,19 @@
+dataset: MAMA-MIA
+project_root: ../..
+raw_root: raw/MAMA-MIA
+output_root: data/MAMA-MIA
+split_root: splits/MAMA-MIA
+workers: 1
+source_manifest: manifest_1787253950256499168.csv
+verify_source_md5: true
+processing:
+  target_spacing_dhw: [2.0, 0.7, 0.7]
+  normalization_epsilon: 1.0e-8
+  image_order: 3
+  segmentation_order: 1
+  anisotropy_threshold: 3.0
+storage:
+  blosc2_version: 4.1.2
+  clevel: 8
+  chunk_spatial: 64
+  block_spatial: 16

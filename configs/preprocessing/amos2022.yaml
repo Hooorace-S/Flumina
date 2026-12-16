@@ -1,0 +1,10 @@
+dataset: AMOS-2022
+project_root: ../..
+raw_root: raw/AMOS-2022
+output_root: data/AMOS-2022
+split_root: splits/AMOS-2022
+reference_manifest: splits/AMOS-2022/reference.json
+image_pattern: imagesTr/{case_id}_0000.nii.gz
+label_pattern: labelsTr/{case_id}.nii.gz
+verify_reference: true
+case_paths: {}
