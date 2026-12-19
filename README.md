@@ -75,11 +75,6 @@ Flumina-S on AMOS-2022.
 GPU_IDS=0 bash scripts/AMOS-2022/train_flumina_s_amos2022.sh
 ```
 
-New runs use `extensive` training augmentation by default. To use the original
-transforms, pass `--augmentation basic` to a training script or set
-`"augmentation": "basic"` in the training JSON. Resuming a run keeps its saved
-mode. Older runs without an augmentation field use `basic`.
-
 ## Inference
 
 To evaluate the last checkpoint from the default AMOS-2022 run, use its
